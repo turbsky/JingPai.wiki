@@ -1,1 +1,1 @@
-# Welcome to the JingPai wiki!
+# 这个wiki是任何人可以编辑的吗
